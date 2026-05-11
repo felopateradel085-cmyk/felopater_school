@@ -20,3 +20,6 @@ Werkzeug==3.1.8
 flask
 flask-sqlalchemy
 gunicorn
+flask
+gunicorn
+flask-sqlalchemy
